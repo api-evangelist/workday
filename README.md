@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Collection of Workday REST and SOAP APIs for human capital management, financial management, enterprise planning, analytics, and platform extensibility.
+Workday provides a comprehensive suite of cloud‑based enterprise applications covering human capital management, financial management, planning, analytics, and platform extensibility. Its APIs enable programmatic access to core HR, payroll, procurement, adaptive planning, and custom extensions, supporting integration across the full Workday ecosystem for large organizations worldwide.
 
 **Areas:** Cloud Computing · Enterprise Software · Financial Management · HCM · Software-as-a-Service
 
@@ -154,12 +154,6 @@ Multi-step workflows that chain operations into a business task.
 - [Workday Terminate Worker](https://apis.io/arazzos/workday/workday-terminate-worker-workflow/)
 - [Workday WQL Discover and Query](https://apis.io/arazzos/workday/workday-wql-discover-and-query-workflow/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/workday/](https://apis.io/graphqls/workday/workday-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -172,7 +166,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Workday Agentic Access](https://apis.io/agentic-access/workday/workday-agentic-access/)
 
-#### JSON Schema (205)
+#### JSON Schema (206)
 
 The data models the API reads and writes.
 
@@ -201,7 +195,7 @@ The data models the API reads and writes.
 - [CompensationGrade](https://apis.io/schemas/workday/compensation-compensation-grade/)
 - [CompensationPlan](https://apis.io/schemas/workday/compensation-compensation-plan/)
 - [CompensationScorecard](https://apis.io/schemas/workday/compensation-compensation-scorecard/)
-- …and 180 more published on APIs.io
+- …and 181 more published on APIs.io
 
 #### JSON Structure (117)
 
@@ -234,7 +228,7 @@ Data models expressed in JSON Structure.
 - [Compensation Error Response Structure](https://apis.io/json-structure/workday/compensation-error-response-structure/)
 - …and 92 more published on APIs.io
 
-#### JSON-LD (17)
+#### JSON-LD (18)
 
 Linked-data contexts for the provider's vocabulary.
 
@@ -254,6 +248,7 @@ Linked-data contexts for the provider's vocabulary.
 - [Staffing Context](https://apis.io/jsonld/workday/staffing-context/)
 - [Talent Context](https://apis.io/jsonld/workday/talent-context/)
 - [Timetracking Context](https://apis.io/jsonld/workday/timeTracking-context/)
+- [Workday Context](https://apis.io/jsonld/workday/workday-context/)
 - [Wql Context](https://apis.io/jsonld/workday/wql-context/)
 
 #### Vocabulary (1)
@@ -324,32 +319,43 @@ Postman and Open Collection request collections.
 - [Workday Prism Analytics Datasets API](https://apis.io/collections/workday/open-workday-datasets-api/)
 - …and 51 more published on APIs.io
 
-#### Overlays (16)
+#### Overlays (62)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Workday Absence Types Api Phrasing Overlay](https://apis.io/overlays/workday/workday-absence-types-api-phrasing-overlay/)
 - [Workday Absencemanagement Overlay](https://apis.io/overlays/workday/workday-absenceManagement-overlay/)
+- [Workday Accounting Api Phrasing Overlay](https://apis.io/overlays/workday/workday-accounting-api-phrasing-overlay/)
+- [Workday Benefit Elections Api Phrasing Overlay](https://apis.io/overlays/workday/workday-benefit-elections-api-phrasing-overlay/)
+- [Workday Benefit Plans Api Phrasing Overlay](https://apis.io/overlays/workday/workday-benefit-plans-api-phrasing-overlay/)
 - [Workday Benefits Overlay](https://apis.io/overlays/workday/workday-benefits-overlay/)
+- [Workday Candidates Api Phrasing Overlay](https://apis.io/overlays/workday/workday-candidates-api-phrasing-overlay/)
 - [Workday Common Overlay](https://apis.io/overlays/workday/workday-common-overlay/)
 - [Workday Compensation Overlay](https://apis.io/overlays/workday/workday-compensation-overlay/)
+- [Workday Compensation Plans Api Phrasing Overlay](https://apis.io/overlays/workday/workday-compensation-plans-api-phrasing-overlay/)
+- [Workday Contact Information Api Phrasing Overlay](https://apis.io/overlays/workday/workday-contact-information-api-phrasing-overlay/)
+- [Workday Data Change Tasks Api Phrasing Overlay](https://apis.io/overlays/workday/workday-data-change-tasks-api-phrasing-overlay/)
+- [Workday Data Sources Api Phrasing Overlay](https://apis.io/overlays/workday/workday-data-sources-api-phrasing-overlay/)
+- [Workday Datasets Api Phrasing Overlay](https://apis.io/overlays/workday/workday-datasets-api-phrasing-overlay/)
+- [Workday Dependents Api Phrasing Overlay](https://apis.io/overlays/workday/workday-dependents-api-phrasing-overlay/)
+- [Workday Expenses Api Phrasing Overlay](https://apis.io/overlays/workday/workday-expenses-api-phrasing-overlay/)
+- [Workday Feedback Api Phrasing Overlay](https://apis.io/overlays/workday/workday-feedback-api-phrasing-overlay/)
+- [Workday File Containers Api Phrasing Overlay](https://apis.io/overlays/workday/workday-file-containers-api-phrasing-overlay/)
 - [Workday Financialmanagement Overlay](https://apis.io/overlays/workday/workday-financialManagement-overlay/)
+- [Workday Goals Api Phrasing Overlay](https://apis.io/overlays/workday/workday-goals-api-phrasing-overlay/)
 - [Workday Hcm Overlay](https://apis.io/overlays/workday/workday-hcm-overlay/)
-- [Workday Payroll Overlay](https://apis.io/overlays/workday/workday-payroll-overlay/)
-- [Workday Performancemanagement Overlay](https://apis.io/overlays/workday/workday-performanceManagement-overlay/)
-- [Workday Person Overlay](https://apis.io/overlays/workday/workday-person-overlay/)
-- [Workday Prismanalytics Overlay](https://apis.io/overlays/workday/workday-prismAnalytics-overlay/)
-- [Workday Raas Overlay](https://apis.io/overlays/workday/workday-raas-overlay/)
-- [Workday Recruiting Overlay](https://apis.io/overlays/workday/workday-recruiting-overlay/)
-- [Workday Staffing Overlay](https://apis.io/overlays/workday/workday-staffing-overlay/)
-- [Workday Talent Overlay](https://apis.io/overlays/workday/workday-talent-overlay/)
-- [Workday Timetracking Overlay](https://apis.io/overlays/workday/workday-timeTracking-overlay/)
-- [Workday Wql Overlay](https://apis.io/overlays/workday/workday-wql-overlay/)
+- [Workday Job Applications Api Phrasing Overlay](https://apis.io/overlays/workday/workday-job-applications-api-phrasing-overlay/)
+- [Workday Job Postings Api Phrasing Overlay](https://apis.io/overlays/workday/workday-job-postings-api-phrasing-overlay/)
+- [Workday Job Profiles Api Phrasing Overlay](https://apis.io/overlays/workday/workday-job-profiles-api-phrasing-overlay/)
+- [Workday Job Requisitions Api Phrasing Overlay](https://apis.io/overlays/workday/workday-job-requisitions-api-phrasing-overlay/)
+- …and 37 more published on APIs.io
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Workday — jsonschema rules](https://apis.io/rules/workday/workday-jsonschema-spectral-rules/)
+- [Workday API Rules](https://apis.io/rules/workday/workday-rules/)
 - [Workday API Rules](https://apis.io/rules/workday/workday-spectral-rules/)
 
 #### Security (3)
@@ -390,7 +396,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.workday.com/)
 - [Documentation](https://community.workday.com/api)
-- [Getting started](https://community.workday.com/api-start)
 - [API reference](https://community.workday.com/sites/default/files/file-hosting/productionapi/index.html)
 - [Support](https://www.workday.com/en-us/services/support.html)
 - [Blog](https://blog.workday.com/en-us/application-development.html)
@@ -401,18 +406,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 69.2 |
+| Contract quality | 77.4 |
 | Contract governance | 31.8 |
-| Operational transparency | 39.5 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 44.0 |
-| Access clarity | 47.4 |
+| Access clarity | 46.8 |
 
-**Agent readiness 34.4** — agent-ready
+**Agent readiness 38.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -422,7 +427,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -437,8 +442,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 39.2** — Employment & Payroll
+**Regulatory alignment 33.3** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/workday/](https://apis.io/providers/workday/).
 
